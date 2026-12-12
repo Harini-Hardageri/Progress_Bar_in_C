@@ -1,4 +1,4 @@
-## 1. Simple Progress Bar
+# 1. Simple Progress Bar
 Simulates multiple tasks running simultaneously using animated progress bars in the terminal.
 
 ## Key Features
@@ -24,5 +24,6 @@ Simulates multiple tasks running simultaneously using animated progress bars in 
 ![Progress_Bar_Ouput_4](https://github.com/user-attachments/assets/2cd28e9f-c869-4bed-afee-530e08182b77)
 
 
+# 2. Graphical Progress Bar
 
 
